@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="icons/devotion-mark-dark.svg">
-    <img src="icons/devotion-mark-light.svg" alt="Devotion Software" width="96" height="96">
+    <source media="(prefers-color-scheme: dark)" srcset="icons/devotion-transparent-dark.svg">
+    <img src="icons/devotion-transparent-light.svg" alt="Devotion Software" width="144" height="144">
   </picture>
 </p>
 
@@ -24,8 +24,8 @@ These projects are all a work in progress, and will always be developed further 
   <tr>
     <td width="72" align="center">
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="icons/rowmance-mark-dark.svg">
-        <img src="icons/rowmance-mark-light.svg" alt="" width="56" height="56">
+        <source media="(prefers-color-scheme: dark)" srcset="icons/rowmance-transparent-dark.svg">
+        <img src="icons/rowmance-transparent-light.svg" alt="" width="84" height="84">
       </picture>
     </td>
     <td><a href="https://github.com/devotion-software/rowmance/releases"><strong>Rowmance</strong></a><br>DB client</td>
@@ -35,8 +35,8 @@ These projects are all a work in progress, and will always be developed further 
   <tr>
     <td align="center">
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="icons/commitment-mark-dark.svg">
-        <img src="icons/commitment-mark-light.svg" alt="" width="56" height="56">
+        <source media="(prefers-color-scheme: dark)" srcset="icons/commitment-transparent-dark.svg">
+        <img src="icons/commitment-transparent-light.svg" alt="" width="84" height="84">
       </picture>
     </td>
     <td><strong>Commitment</strong><br>Git GUI</td>
@@ -46,8 +46,8 @@ These projects are all a work in progress, and will always be developed further 
   <tr>
     <td align="center">
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="icons/cameraderie-mark-dark.svg">
-        <img src="icons/cameraderie-mark-light.svg" alt="" width="56" height="56">
+        <source media="(prefers-color-scheme: dark)" srcset="icons/cameraderie-transparent-dark.svg">
+        <img src="icons/cameraderie-transparent-light.svg" alt="" width="84" height="84">
       </picture>
     </td>
     <td><strong>Cameraderie</strong><br>Photo sharing in groups</td>
@@ -57,8 +57,8 @@ These projects are all a work in progress, and will always be developed further 
   <tr>
     <td align="center">
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="icons/duet-mark-dark.svg">
-        <img src="icons/duet-mark-light.svg" alt="" width="56" height="56">
+        <source media="(prefers-color-scheme: dark)" srcset="icons/duet-transparent-dark.svg">
+        <img src="icons/duet-transparent-light.svg" alt="" width="84" height="84">
       </picture>
     </td>
     <td><a href="https://duet.devotion.software"><strong>Duet</strong></a><br>Quick multi project todo tracker</td>
@@ -68,8 +68,8 @@ These projects are all a work in progress, and will always be developed further 
   <tr>
     <td align="center">
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="icons/availabliss-mark-dark.svg">
-        <img src="icons/availabliss-mark-light.svg" alt="" width="56" height="56">
+        <source media="(prefers-color-scheme: dark)" srcset="icons/availabliss-transparent-dark.svg">
+        <img src="icons/availabliss-transparent-light.svg" alt="" width="84" height="84">
       </picture>
     </td>
     <td><a href="https://availabliss.com"><strong>Availabliss</strong></a><br>Find a time when everyone's free</td>
@@ -79,8 +79,8 @@ These projects are all a work in progress, and will always be developed further 
   <tr>
     <td align="center">
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="icons/wrappy-mark-dark.svg">
-        <img src="icons/wrappy-mark-light.svg" alt="" width="56" height="56">
+        <source media="(prefers-color-scheme: dark)" srcset="icons/wrappy-transparent-dark.svg">
+        <img src="icons/wrappy-transparent-light.svg" alt="" width="84" height="84">
       </picture>
     </td>
     <td><a href="https://wrappy.gift"><strong>Wrappy</strong></a><br>Wish lists and Secret Santa</td>
