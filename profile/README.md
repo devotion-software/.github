@@ -89,11 +89,10 @@ Devotion Software is the umbrella for all my personal projects. During my day to
 
 ## How I work
 
-**Small by design.** Each product does one job well. I would rather ship a few focused tools than one that tries to do everything.
-
-**Used every day.** I build the tools I want for my own work, and I use them daily. If something gets in the way, it gets fixed.
-
-**Looked after.** Shipping is the start. Updates keep coming long after launch.
+1. **Find a problem.** At work or throughout life, I look for friction points. 'Could software improve this process?' and 'How would I improve this software?' are questions which are always in my mind.
+2. **Build it.** I write requirements, features I want it to have, design the layout, and I gradually iterate over and over with Claude. This allows me to reach a working piece of software much faster than I'd be able to otherwise.
+3. **Use it.** I then use the app, as much as I can. Every day at work, every time I organise an event or just whenever the opportunity arises. This means the software is thoroughly tested over and over as I use it repeatedly in different ways.
+4. **Improve it.** Each bug, missing features or unintuitive design is logged, and soon I have a new version, more robust and better to use. This is the step which never finishes.
 
 ## Get in touch
 
