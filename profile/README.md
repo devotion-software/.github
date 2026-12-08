@@ -14,7 +14,9 @@ I hope these projects do the same for you.</p>
 
 ---
 
-Devotion Software is the umbrella for all my personal projects. During my day to day life, I constantly think about how I'd build software differently. With the rise of AI, it's become feasible to build your own software to solve problems in exactly the way you want it to. These projects are all a work in progress, and will always be developed further as I continue to use them.
+Devotion Software is the umbrella for all my personal projects. During my day to day life, I constantly think about how I'd build software differently. With the rise of AI, it's become feasible to build your own software to solve problems in exactly the way you want it to.
+
+These projects are all a work in progress, and will always be developed further as I continue to use them.
 
 ## Projects
 
