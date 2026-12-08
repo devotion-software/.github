@@ -28,6 +28,7 @@ Devotion Software is the umbrella for all my personal projects. During my day to
     </td>
     <td><a href="https://github.com/devotion-software/rowmance/releases"><strong>Rowmance</strong></a><br>DB client</td>
     <td>Developer tools</td>
+    <td><a href="https://github.com/devotion-software/rowmance">Repo</a></td>
   </tr>
   <tr>
     <td align="center">
@@ -38,6 +39,7 @@ Devotion Software is the umbrella for all my personal projects. During my day to
     </td>
     <td><strong>Commitment</strong><br>Git GUI</td>
     <td>Developer tools</td>
+    <td><a href="https://github.com/devotion-software/commitment">Repo</a></td>
   </tr>
   <tr>
     <td align="center">
@@ -48,6 +50,7 @@ Devotion Software is the umbrella for all my personal projects. During my day to
     </td>
     <td><strong>Cameraderie</strong><br>Photo sharing in groups</td>
     <td>Social</td>
+    <td><a href="https://github.com/devotion-software/cameraderie">Repo</a></td>
   </tr>
   <tr>
     <td align="center">
@@ -58,6 +61,7 @@ Devotion Software is the umbrella for all my personal projects. During my day to
     </td>
     <td><a href="https://duet.devotion.software"><strong>Duet</strong></a><br>Quick multi project todo tracker</td>
     <td>Productivity</td>
+    <td><a href="https://github.com/devotion-software/duet">Repo</a></td>
   </tr>
   <tr>
     <td align="center">
@@ -68,6 +72,7 @@ Devotion Software is the umbrella for all my personal projects. During my day to
     </td>
     <td><a href="https://availabliss.com"><strong>Availabliss</strong></a><br>Find a time when everyone's free</td>
     <td>Social</td>
+    <td><a href="https://github.com/devotion-software/availabliss">Repo</a></td>
   </tr>
   <tr>
     <td align="center">
@@ -78,6 +83,7 @@ Devotion Software is the umbrella for all my personal projects. During my day to
     </td>
     <td><a href="https://wrappy.gift"><strong>Wrappy</strong></a><br>Wish lists and Secret Santa</td>
     <td>Social</td>
+    <td><a href="https://github.com/devotion-software/wrappy">Repo</a></td>
   </tr>
 </table>
 
