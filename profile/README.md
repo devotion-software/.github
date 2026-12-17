@@ -88,13 +88,23 @@ These projects are all a work in progress, and will always be developed further 
     <td><a href="https://github.com/devotion-software/wrappy">Repo</a></td>
   </tr>
   <tr>
-    <td align="center"></td>
+    <td align="center">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="icons/contentment-transparent-dark.svg">
+        <img src="icons/contentment-transparent-light.svg" alt="" width="56" height="56">
+      </picture>
+    </td>
     <td><strong>Contentment</strong><br>Click-to-edit CMS for existing websites</td>
     <td>Developer tools</td>
     <td><a href="https://github.com/devotion-software/contentment">Repo</a></td>
   </tr>
   <tr>
-    <td align="center"></td>
+    <td align="center">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="icons/delightbox-transparent-dark.svg">
+        <img src="icons/delightbox-transparent-light.svg" alt="" width="56" height="56">
+      </picture>
+    </td>
     <td><a href="https://delightbox.app"><strong>Delightbox</strong></a><br>Client galleries and print sales for photographers</td>
     <td>Business</td>
     <td><a href="https://github.com/devotion-software/delightbox">Repo</a></td>
