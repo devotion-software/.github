@@ -87,6 +87,18 @@ These projects are all a work in progress, and will always be developed further 
     <td>Social</td>
     <td><a href="https://github.com/devotion-software/wrappy">Repo</a></td>
   </tr>
+  <tr>
+    <td align="center"></td>
+    <td><strong>Contentment</strong><br>Click-to-edit CMS for existing websites</td>
+    <td>Developer tools</td>
+    <td><a href="https://github.com/devotion-software/contentment">Repo</a></td>
+  </tr>
+  <tr>
+    <td align="center"></td>
+    <td><a href="https://delightbox.app"><strong>Delightbox</strong></a><br>Client galleries and print sales for photographers</td>
+    <td>Business</td>
+    <td><a href="https://github.com/devotion-software/delightbox">Repo</a></td>
+  </tr>
 </table>
 
 ## How I work
